@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d6e75251fc033241802301303f34dc0, type: 3}
+  m_Name: SpawnerSettings
+  m_EditorClassIdentifier: Assembly-CSharp::ZombieSurvivors.Core.Spawn.SpawnerSettings
+  EnemyPrefab: {fileID: 1050010822832799333, guid: 767a8a800cb6c2f4fa862e33e45f6a12, type: 3}
+  SpawnInterval: 1
+  SpawnRadius: 20
